@@ -1,13 +1,246 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="de">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Ethio-Restaurnt</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Mishamisho – Authentische Äthiopische Küche in Frankfurt</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Open+Sans&display=swap" rel="stylesheet">
+  <style>
+    /* Grundstruktur */
+    body { margin: 0; font-family: 'Open Sans', sans-serif; background: #111; color: #eee; }
+    html { scroll-behavior: smooth; }
+
+    header { background: #000; }
+    .nav-container { max-width: 1200px; margin: auto; display: flex; justify-content: space-between; align-items: center; padding: 1rem; flex-wrap: wrap; }
+    .logo svg { width: 60px; height: 60px; }
+    nav ul { list-style: none; margin: 0; padding: 0; display: flex; gap: 1rem; flex-wrap: wrap; }
+    nav a { color: white; text-decoration: none; font-weight: 600; transition: color .3s; }
+    nav a:hover { color: gold; }
+
+    /* Hero-Sektion */
+    .hero { background: url('img/interior-decor.jpg') center/cover no-repeat; padding: 8rem 2rem; text-align: center; }
+    .hero h1 { font-family: 'Playfair Display', serif; font-size: 3rem; margin-bottom: .5rem; }
+    .hero p { font-size: 1.2rem; color: #ccc; margin-bottom: 1.5rem; }
+    .btn { background: gold; color: #000; padding: .75rem 1.5rem; border: none; border-radius: 5px; font-weight: 700; cursor: pointer; text-decoration: none; transition: background .3s; }
+    .btn:hover { background: darkgoldenrod; }
+
+    /* Sections allgemein */
+    section { padding: 4rem 2rem; max-width: 1100px; margin: auto; }
+    h2 { font-family: 'Playfair Display', serif; font-size: 2rem; color: gold; text-align: center; margin-bottom: 2rem; }
+
+    /* Menü-Karten */
+    .menu-items { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px,1fr)); gap: 2rem; }
+    .menu-card { background: #222; border: 1px solid #444; border-radius: 10px; padding: 1.5rem; text-align: center; transition: transform .3s; }
+    .menu-card:hover { transform: scale(1.03); }
+    .menu-card h3 { color: #fff; font-size: 1.3rem; margin-bottom: .5rem; }
+    .menu-price { color: gold; font-weight: bold; font-size: 1.1rem; display: block; margin-bottom: .7rem; }
+    .menu-card p { color: #ccc; margin: 0; }
+
+    /* Slider */
+    .slider { position: relative; max-width: 900px; margin: 50px auto; overflow: hidden; border-radius: 10px; box-shadow: 0 0 10px #000; }
+    .slides { display: flex; transition: transform .5s ease-in-out; }
+    .slides img { width: 100%; height: 400px; flex-shrink: 0; object-fit: cover; user-select: none; }
+    .arrow { position: absolute; top: 50%; transform: translateY(-50%); background: rgba(0,0,0,.5); color: gold; font-size: 2rem; border: none; padding: .5rem; border-radius: 50%; cursor: pointer; z-index: 2; }
+    .arrow.left { left: 10px; }
+    .arrow.right { right: 10px; }
+    .arrow:hover { background: rgba(0,0,0,.8); }
+
+    /* Kontakt-Formular */
+    .contact-info { text-align: center; }
+    .contact-info input, .contact-info textarea, .contact-info button { width: 100%; max-width: 500px; margin: .5rem auto; display: block; padding: .75rem; border-radius: 5px; border: none; font-size: 1rem; }
+    
+    button.btn { background: gold; color: black; font-weight: 700; cursor: pointer; transition: background .3s; }
+    button.btn:hover { background: darkgoldenrod; }
+
+    footer { background: #000; color: #777; text-align: center; padding: 2rem; font-size: .9rem; }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+      .hero h1 { font-size: 2rem; }
+      .hero p { font-size: 1rem; }
+      .slides img { height: 250px; }
+    }
+  </style>
 </head>
 <body>
-    <h1>Ethio-Restaurnt</h1>
-    <p>Ethio Restaurant in Frankfurt</p>
-    
+  <header>
+    <div class="nav-container">
+      <div class="logo">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120">
+          <circle cx="60" cy="60" r="50" fill="gold" stroke="darkred" stroke-width="5" />
+          <text x="60" y="70" text-anchor="middle" fill="black" font-size="40" font-family="Playfair Display">M</text>
+        </svg>
+      </div>
+      <nav>
+        <ul>
+          <li><a href="#start">Start</a></li>
+          <li><a href="#about">Über uns</a></li>
+          <li><a href="#menu">Speisekarte</a></li>
+          <li><a href="#gallery">Galerie</a></li>
+          <li><a href="#reservation">Reservierung</a></li>
+          <li><a href="#contact">Kontakt</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+<p>Fekadu hat den Text aenderung gemacht!</p>
+
+  <section class="hero" id="start">
+    <h1>Willkommen bei Mishamisho</h1>
+    <p>Authentische äthiopische Küche im Herzen Frankfurts</p>
+    <a href="#reservation" class="btn">Jetzt reservieren</a>
+  </section>
+
+  <section id="about">
+    <h2>Über Mishamisho – Authentische äthiopische Küche in Frankfurt</h2>
+    <p>Im Mishamisho erleben Sie die faszinierende Vielfalt und den einzigartigen Geschmack der äthiopischen Küche – mitten in Frankfurt am Main. Wir bieten Ihnen traditionelle Gerichte mit frischen, hochwertigen Zutaten, liebevoll zubereitet nach original äthiopischen Rezepten.</p>
+    <p>Unser Restaurant ist der perfekte Ort, um exotische Aromen in einem stilvollen und gemütlichen Ambiente zu genießen. Ob ein Abend mit Freunden, ein Familienessen oder ein besonderes Event – Mishamisho bringt Ihnen die kulinarische Kultur Äthiopiens näher.</p>
+    <p>Besuchen Sie uns und entdecken Sie die reiche Küche Äthiopiens, kombiniert mit erstklassigem Service und einem einladenden Ambiente im Herzen Frankfurts.</p>
+  </section>
+
+  <section id="menu">
+    <h2>Unsere Speisekarte</h2>
+    <div class="menu-items">
+      <div class="menu-card">
+        <h3>Doro Wat (Hühnchen-Eintopf)</h3>
+        <span class="menu-price">€18,50</span>
+        <p>Würziger äthiopischer Hühnchen-Eintopf mit Berbere-Gewürz, serviert mit Injera und hartgekochtem Ei.</p>
+      </div>
+      <div class="menu-card">
+        <h3>Yebeg Alicha (Lammgeschmort)</h3>
+        <span class="menu-price">€21,00</span>
+        <p>Zart geschmortes Lammfleisch in milder Gewürzsauce, begleitet von traditionellen Beilagen.</p>
+      </div>
+      <div class="menu-card">
+        <h3>Vegetarische Platte</h3>
+        <span class="menu-price">€16,00</span>
+        <p>Auswahl an verschiedenen äthiopischen Gemüsespezialitäten, perfekt gewürzt und mit Injera serviert.</p>
+      </div>
+      <div class="menu-card">
+        <h3>Kitfo (Hackfleischgericht)</h3>
+        <span class="menu-price">€22,50</span>
+        <p>Fein gehacktes Rindfleisch mit äthiopischen Gewürzen, serviert roh oder leicht gegart.</p>
+      </div>
+      <div class="menu-card">
+        <h3>Tej (Äthiopischer Honigwein)</h3>
+        <span class="menu-price">€6,00</span>
+        <p>Traditioneller Honigwein mit einem Hauch von Gewürzen – der perfekte Begleiter zu Ihren Speisen.</p>
+      </div>
+      <div class="menu-card">
+        <h3>Tibs (Gebratenes Fleisch oder Gemüse)</h3>
+        <span class="menu-price">€19,00</span>
+        <p>Würzig gebratenes Rindfleisch oder Gemüse, serviert mit injera und traditionellen Beilagen.</p>
+      </div>
+      <div class="menu-card">
+        <h3>Shiro (Kichererbsenpüree)</h3>
+        <span class="menu-price">€14,50</span>
+        <p>Feines Kichererbsenpüree mit Gewürzen, eine klassische vegetarische Spezialität.</p>
+      </div>
+      <div class="menu-card">
+        <h3>Gomen (Kohlgericht)</h3>
+        <span class="menu-price">€13,50</span>
+        <p>Geschmorter Grünkohl mit Zwiebeln und Gewürzen, herzhaft und gesund.</p>
+      </div>
+      <div class="menu-card">
+        <h3>Firfir (Injera mit Sauce)</h3>
+        <span class="menu-price">€15,00</span>
+        <p>Zerkleinertes Injera mit würziger Sauce, ideal zum Teilen oder als leichter Snack.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="gallery">
+    <h2>Galerie</h2>
+    <div class="slider" aria-label="Galerie äthiopischer Gerichte">
+      <button class="arrow left" aria-label="Vorheriges Bild">&#10094;</button>
+      <div class="slides">
+        <img src="img/birele.png" alt="Doro Wat - Äthiopischer Hühnchen-Eintopf" />
+        <img src="img/tisch.jpg" alt="Innenraum des Mishamisho Restaurants" />
+        <img src="img/tej.jpg" alt="Gedeckter Tisch mit Tej - Äthiopischer Honigwein" />
+        <img src="img/tibs.png" alt="Nahaufnahme eines äthiopischen Gerichts - Tibs" />
+        <img src="img/beyaynetu.webp" alt="Nahaufnahme eines äthiopischen Gerichts - Tibs" />
+        <img src="img/yeteleyaye.webp" alt="Nahaufnahme eines äthiopischen Gerichts - Tibs" />
+      </div>
+      <button class="arrow right" aria-label="Nächstes Bild">&#10095;</button>
+      <button class="arrow left" aria-label="Nächstes Bild"> &#10094;</button>
+
+      
+
+    </div>
+  
+  </section>
+
+  <!-- <section id="gallery">
+    <h2>Galerie</h2>
+    <div class="slider" aria-label="Bilderslider">
+      <button class="arrow left" aria-label="Vorheriges Bild">&#10094;</button>
+      <div class="slides">
+        <img src="img/birele.png" alt="Doro Wat">
+        <img src="img/tisch.jpg" alt="Innenraum">
+        <img src="img/tej.jpg" alt="Tej">
+        <img src="img/tibs.png" alt="Tibs">
+        <img src="img/beyaynetu.webp" alt="beyaynetu">
+        <img src="img/yeteleyaye.webp" alt="yeteleyaye">
+        
+      </div>
+      <button class="arrow right" aria-label="Nächstes Bild">&#10095;</button>
+    </div>
+  </section> -->
+
+  <section id="reservation">
+    <h2>Reservierung</h2>
+    <form class="contact-info" action="#" method="post">
+      <input type="text" name="name" placeholder="Ihr Name" required>
+      <input type="email" name="email" placeholder="Ihre E-Mail" required>
+      <input type="date" name="date" required>
+      <input type="time" name="time" required>
+      <input type="number" name="persons" placeholder="Personenzahl" min="1" max="20" required>
+      <textarea name="wishes" placeholder="Besondere Wünsche" rows="3"></textarea>
+      <button class="btn" type="submit">Reservieren</button>
+    </form>
+  </section>
+
+  <section id="contact">
+    <h2>Kontakt</h2>
+    <div class="contact-info">
+      <p><strong>Mishamisho Restaurant</strong></p>
+      <p>Herbesthalerstr. 6, 65929 Frankfurt am Main</p>
+      <p>Tel: <a href="tel:+4917866706922" style="color:gold;">0178 66706922</a></p>
+      <p>Email: <a href="mailto:kontakt@mishamisho.de" style="color:gold;">kontakt@mishamisho.de</a></p>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Mishamisho Restaurant</p>
+  </footer>
+
+  <script>
+    const slidesEl = document.querySelector('.slides');
+    const imgs = document.querySelectorAll('.slides img');
+    const left = document.querySelector('.arrow.left');
+    const right = document.querySelector('.arrow.right');
+    let idx = 0;
+
+    function showSlide(i) {
+      const w = imgs[0].clientWidth;
+      slidesEl.style.transform = `translateX(-${i * w}px)`;
+    }
+
+    right.addEventListener('click', () => {
+      idx = (idx + 1) % imgs.length;
+      showSlide(idx);
+    });
+    left.addEventListener('click', () => {
+      idx = (idx - 1 + imgs.length) % imgs.length;
+      showSlide(idx);
+    });
+
+    setInterval(() => {
+      idx = (idx + 1) % imgs.length;
+      showSlide(idx);
+    }, 4000);
+
+    window.addEventListener('resize', () => showSlide(idx));
+  </script>
 </body>
 </html>
